@@ -1,0 +1,15 @@
+{
+  "extends": "next/core-web-vitals",
+  "rules": {
+    // "no-undef": "error",
+    // "no-unused-vars": "warn",
+    "no-duplicate-imports": "warn",
+    // "import/no-unresolved": "error",
+    "react/react-in-jsx-scope": "off",
+    "react/no-unknown-property": "error",
+
+    "react/no-unescaped-entities": "off",
+    "@next/next/no-page-custom-font": "off"
+ 
+  }
+}

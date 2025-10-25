@@ -1,0 +1,17 @@
+services:
+  naxi-frontend:
+    container_name: naxi-admin-dashboard
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    ports:
+      - "3003:3003"
+    networks:
+      - naxi-net
+    restart: unless-stopped
+
+networks:
+  naxi-net:
+    external: true
